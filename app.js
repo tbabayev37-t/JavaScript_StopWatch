@@ -30,7 +30,7 @@ function Start() {
 
         updateDisplay();
 
-    }, 100);  
+    }, 1000);  
 }
 
 function Stop() {
